@@ -1,0 +1,10 @@
+C:\Users\kjbub\source\repos\texidor\Texidor\bin\Debug\Texidor.exe.config
+C:\Users\kjbub\source\repos\texidor\Texidor\bin\Debug\Texidor.exe
+C:\Users\kjbub\source\repos\texidor\Texidor\bin\Debug\Texidor.pdb
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.csproj.AssemblyReference.cache
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.Properties.Resources.resources
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.csproj.GenerateResource.cache
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.csproj.CoreCompileInputs.cache
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.exe
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.pdb
+C:\Users\kjbub\source\repos\texidor\Texidor\obj\Debug\Texidor.Form1.resources
